@@ -1,0 +1,8 @@
+private/
+.env
+.env.*
+node_modules/
+dist/
+__pycache__/
+*.tar.gz
+.atl/
