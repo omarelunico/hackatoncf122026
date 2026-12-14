@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Copiloto de reposición para tiendas</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px; color: #17202a; }
+    h1 { margin-bottom: 0; }
+    .muted { color: #5d6d7e; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { padding: 8px 6px; border-bottom: 1px solid #e5e8e8; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    input[type=number] { width: 72px; padding: 4px; text-align: right; }
+    td.order { font-weight: 700; font-size: 18px; }
+    button { padding: 10px 18px; border: 0; border-radius: 6px; background: #1f618d; color: #fff; font-size: 16px; cursor: pointer; }
+    button:disabled { opacity: .5; }
+    #explanation { white-space: pre-wrap; background: #f4f6f7; border-radius: 8px; padding: 16px; }
+    svg { vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <h1>¿Qué debo pedir esta semana?</h1>
+  <p>
+    <label><strong>Subir mis ventas (CSV):</strong> <input type="file" id="file" accept=".csv,text/csv"></label><br>
+    <span class="muted">Columnas fecha, producto y cantidad, con al menos 5 semanas. El archivo no se guarda.
+    <a href="ejemplo.csv" download>Descargar archivo de ejemplo</a></span>
+  </p>
+  <p class="muted" id="status">Cargando pronóstico…</p>
+  <table hidden>
+    <thead><tr><th>Producto</th><th>Últimas 8 semanas</th><th>Venta esperada</th><th>Stock actual</th><th>Pedir</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <button id="explain" hidden>Explicar mi plan de compra</button>
+  <p id="explanation" hidden></p>
+  <p class="muted">Prototipo. Pronóstico con Amazon SageMaker y explicación con Amazon Bedrock. Los nombres son
+    genéricos y las cantidades están reescaladas. La venta esperada nunca supera la mejor de las últimas 4 semanas.
+    En una prueba de 6 semanas con 50 productos, el error medio fue de 3.3 unidades por producto y semana
+    (4.1 con el promedio de 4 semanas). El stock mostrado es de ejemplo: puedes editarlo.</p>
+  <script src="config.js"></script>
+  <script>
+    const $ = (selector) => document.querySelector(selector);
+    let stockInputs = {};
+    let uploaded = null; // CSV text of the shop owner, null for the sample shop
+
+    function sparkline(values) {
+      const max = Math.max(...values, 1);
+      const points = values.map((v, i) => `${i * 14 + 2},${26 - (v / max) * 22}`).join(" ");
+      return `<svg width="104" height="30" role="img" aria-label="${values.map(Number).join(", ")}">` +
+        `<polyline points="${points}" fill="none" stroke="#1f618d" stroke-width="2"/></svg>`;
+    }
+
+    async function api(path, options) {
+      const response = await fetch(window.API_URL + path, options);
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok) throw Object.assign(new Error(body.error || "No se pudo completar la consulta. Intenta de nuevo."), { status: response.status });
+      return body;
+    }
+
+    function addRow(item) {
+      const row = $("tbody").insertRow();
+      row.insertCell().textContent = item.name;
+      row.insertCell().innerHTML = sparkline(item.history.map(Number));
+      const expected = row.insertCell();
+      expected.textContent = item.forecast;
+      if (item.capped) {
+        const note = document.createElement("div");
+        note.className = "muted";
+        note.textContent = "limitado por ventas recientes";
+        expected.append(note);
+      }
+      const input = document.createElement("input");
+      Object.assign(input, { type: "number", min: 0, max: 100000, step: 1 });
+      input.value = uploaded ? 0 : Math.round(item.history.slice(-4).reduce((a, b) => a + b, 0) / 8);
+      input.setAttribute("aria-label", `Stock de ${item.name}`);
+      stockInputs[item.product] = input;
+      row.insertCell().append(input);
+      const order = row.insertCell();
+      order.className = "order";
+      const update = () => { order.textContent = Math.max(0, item.forecast - Math.max(0, Math.floor(input.value || 0))); };
+      input.addEventListener("input", () => { update(); $("#explanation").hidden = true; });
+      update();
+    }
+
+    function show(data) {
+      $("tbody").replaceChildren();
+      stockInputs = {};
+      data.items.forEach(addRow);
+      $("#status").textContent = `Semana del ${data.week.split("-").reverse().join("/")}` +
+        (uploaded ? " · tus ventas: escribe tu stock actual" : " · tienda de ejemplo");
+      $("#explanation").hidden = true;
+      $("table").hidden = $("#explain").hidden = false;
+    }
+
+    const post = (path, payload) =>
+      api(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
+
+    async function postWithRetry(path, payload) {
+      for (let attempt = 1; ; attempt++) {
+        try { return await post(path, payload); }
+        catch (error) {
+          if (error.status === 400 || attempt === 4) throw error;
+          $("#status").textContent = "Activando el modelo…";
+          await new Promise((resolve) => setTimeout(resolve, 6000));
+        }
+      }
+    }
+
+    // Excel often saves CSV files as Windows-1252 instead of UTF-8
+    async function readText(file) {
+      const bytes = await file.arrayBuffer();
+      try { return new TextDecoder("utf-8", { fatal: true }).decode(bytes); }
+      catch { return new TextDecoder("windows-1252").decode(bytes); }
+    }
+
+    $("#file").addEventListener("change", async (event) => {
+      const file = event.target.files[0];
+      if (!file) return;
+      $("#status").textContent = "Analizando tus ventas…";
+      $("table").hidden = $("#explain").hidden = $("#explanation").hidden = true;
+      try {
+        if (file.size > 1000000) throw new Error("El archivo supera el límite de 1 MB.");
+        const text = await readText(file);
+        const data = await postWithRetry("/upload", { csv: text });
+        uploaded = text;
+        show(data);
+      } catch (error) {
+        $("#status").textContent = error.status === 400 ? `${error.message} Corrige el archivo y vuelve a subirlo.` : error.message;
+      }
+      event.target.value = "";
+    });
+
+    async function load(attempt = 1) {
+      try {
+        const data = await api("/forecast");
+        if (!uploaded) show(data);
+      } catch (error) {
+        if (attempt < 5) {
+          $("#status").textContent = "Activando el modelo…";
+          setTimeout(() => load(attempt + 1), 6000);
+          return;
+        }
+        $("#status").textContent = `${error.message} Recarga la página para reintentar.`;
+      }
+    }
+
+    $("#explain").addEventListener("click", async (event) => {
+      const output = $("#explanation");
+      event.target.disabled = true;
+      output.hidden = false;
+      output.textContent = "Analizando…";
+      const stock = Object.fromEntries(Object.entries(stockInputs)
+        .map(([product, input]) => [product, Math.max(0, Math.floor(input.value || 0))]));
+      try {
+        const data = await postWithRetry("/plan", uploaded ? { stock, csv: uploaded } : { stock });
+        $("#status").textContent = "Plan listo";
+        output.textContent = data.explanation;
+      } catch (error) {
+        output.textContent = error.message;
+      }
+      event.target.disabled = false;
+    });
+
+    load();
+  </script>
+</body>
+</html>

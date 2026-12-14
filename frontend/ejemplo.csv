@@ -1,0 +1,783 @@
+fecha,producto,cantidad
+2026-09-07,Arroz 1 kg,8
+2026-09-07,Aceite 1 L,6
+2026-09-07,Leche evaporada,13
+2026-09-07,Azúcar 1 kg,6
+2026-09-07,Fideos 500 g,4
+2026-09-07,Agua 625 ml,10
+2026-09-07,Detergente 500 g,4
+2026-09-07,Galletas surtidas,9
+2026-09-08,Arroz 1 kg,12
+2026-09-08,Aceite 1 L,5
+2026-09-08,Leche evaporada,16
+2026-09-08,Azúcar 1 kg,7
+2026-09-08,Fideos 500 g,3
+2026-09-08,Agua 625 ml,14
+2026-09-08,Detergente 500 g,4
+2026-09-08,Galletas surtidas,9
+2026-09-09,Arroz 1 kg,4
+2026-09-09,Aceite 1 L,2
+2026-09-09,Leche evaporada,10
+2026-09-09,Azúcar 1 kg,6
+2026-09-09,Fideos 500 g,7
+2026-09-09,Agua 625 ml,11
+2026-09-09,Detergente 500 g,4
+2026-09-09,Galletas surtidas,6
+2026-09-10,Arroz 1 kg,10
+2026-09-10,Aceite 1 L,6
+2026-09-10,Leche evaporada,11
+2026-09-10,Azúcar 1 kg,11
+2026-09-10,Fideos 500 g,7
+2026-09-10,Agua 625 ml,16
+2026-09-10,Detergente 500 g,2
+2026-09-10,Galletas surtidas,6
+2026-09-11,Arroz 1 kg,12
+2026-09-11,Aceite 1 L,7
+2026-09-11,Leche evaporada,23
+2026-09-11,Azúcar 1 kg,10
+2026-09-11,Fideos 500 g,7
+2026-09-11,Agua 625 ml,12
+2026-09-11,Detergente 500 g,4
+2026-09-11,Galletas surtidas,15
+2026-09-12,Arroz 1 kg,10
+2026-09-12,Aceite 1 L,7
+2026-09-12,Leche evaporada,22
+2026-09-12,Azúcar 1 kg,6
+2026-09-12,Fideos 500 g,9
+2026-09-12,Agua 625 ml,20
+2026-09-12,Detergente 500 g,2
+2026-09-12,Galletas surtidas,10
+2026-09-13,Arroz 1 kg,12
+2026-09-13,Aceite 1 L,6
+2026-09-13,Leche evaporada,22
+2026-09-13,Azúcar 1 kg,10
+2026-09-13,Fideos 500 g,5
+2026-09-13,Agua 625 ml,19
+2026-09-13,Detergente 500 g,5
+2026-09-13,Galletas surtidas,14
+2026-09-14,Arroz 1 kg,14
+2026-09-14,Aceite 1 L,6
+2026-09-14,Leche evaporada,15
+2026-09-14,Azúcar 1 kg,4
+2026-09-14,Fideos 500 g,7
+2026-09-14,Agua 625 ml,9
+2026-09-14,Detergente 500 g,3
+2026-09-14,Galletas surtidas,4
+2026-09-15,Arroz 1 kg,6
+2026-09-15,Aceite 1 L,4
+2026-09-15,Leche evaporada,20
+2026-09-15,Azúcar 1 kg,2
+2026-09-15,Fideos 500 g,3
+2026-09-15,Agua 625 ml,12
+2026-09-15,Detergente 500 g,5
+2026-09-15,Galletas surtidas,10
+2026-09-16,Arroz 1 kg,3
+2026-09-16,Aceite 1 L,1
+2026-09-16,Leche evaporada,16
+2026-09-16,Azúcar 1 kg,5
+2026-09-16,Fideos 500 g,4
+2026-09-16,Agua 625 ml,15
+2026-09-16,Detergente 500 g,4
+2026-09-16,Galletas surtidas,8
+2026-09-17,Arroz 1 kg,10
+2026-09-17,Aceite 1 L,6
+2026-09-17,Leche evaporada,22
+2026-09-17,Azúcar 1 kg,9
+2026-09-17,Fideos 500 g,7
+2026-09-17,Agua 625 ml,13
+2026-09-17,Detergente 500 g,1
+2026-09-17,Galletas surtidas,12
+2026-09-18,Arroz 1 kg,16
+2026-09-18,Aceite 1 L,8
+2026-09-18,Leche evaporada,10
+2026-09-18,Azúcar 1 kg,8
+2026-09-18,Fideos 500 g,10
+2026-09-18,Agua 625 ml,8
+2026-09-18,Detergente 500 g,4
+2026-09-18,Galletas surtidas,14
+2026-09-19,Arroz 1 kg,8
+2026-09-19,Aceite 1 L,10
+2026-09-19,Leche evaporada,22
+2026-09-19,Azúcar 1 kg,9
+2026-09-19,Fideos 500 g,9
+2026-09-19,Agua 625 ml,18
+2026-09-19,Detergente 500 g,4
+2026-09-19,Galletas surtidas,14
+2026-09-20,Arroz 1 kg,11
+2026-09-20,Aceite 1 L,6
+2026-09-20,Leche evaporada,25
+2026-09-20,Azúcar 1 kg,10
+2026-09-20,Fideos 500 g,7
+2026-09-20,Agua 625 ml,19
+2026-09-20,Detergente 500 g,6
+2026-09-20,Galletas surtidas,10
+2026-09-21,Arroz 1 kg,5
+2026-09-21,Aceite 1 L,5
+2026-09-21,Leche evaporada,13
+2026-09-21,Azúcar 1 kg,6
+2026-09-21,Fideos 500 g,9
+2026-09-21,Agua 625 ml,7
+2026-09-21,Detergente 500 g,4
+2026-09-21,Galletas surtidas,4
+2026-09-22,Arroz 1 kg,7
+2026-09-22,Aceite 1 L,6
+2026-09-22,Leche evaporada,20
+2026-09-22,Azúcar 1 kg,9
+2026-09-22,Fideos 500 g,7
+2026-09-22,Agua 625 ml,12
+2026-09-22,Detergente 500 g,3
+2026-09-22,Galletas surtidas,10
+2026-09-23,Arroz 1 kg,8
+2026-09-23,Aceite 1 L,5
+2026-09-23,Leche evaporada,17
+2026-09-23,Azúcar 1 kg,7
+2026-09-23,Fideos 500 g,8
+2026-09-23,Agua 625 ml,13
+2026-09-23,Detergente 500 g,5
+2026-09-23,Galletas surtidas,9
+2026-09-24,Arroz 1 kg,8
+2026-09-24,Aceite 1 L,4
+2026-09-24,Leche evaporada,14
+2026-09-24,Azúcar 1 kg,9
+2026-09-24,Fideos 500 g,5
+2026-09-24,Agua 625 ml,12
+2026-09-24,Detergente 500 g,5
+2026-09-24,Galletas surtidas,1
+2026-09-25,Arroz 1 kg,9
+2026-09-25,Aceite 1 L,7
+2026-09-25,Leche evaporada,22
+2026-09-25,Azúcar 1 kg,10
+2026-09-25,Fideos 500 g,7
+2026-09-25,Agua 625 ml,18
+2026-09-25,Detergente 500 g,4
+2026-09-25,Galletas surtidas,10
+2026-09-26,Arroz 1 kg,20
+2026-09-26,Aceite 1 L,8
+2026-09-26,Leche evaporada,17
+2026-09-26,Azúcar 1 kg,10
+2026-09-26,Fideos 500 g,8
+2026-09-26,Agua 625 ml,15
+2026-09-26,Detergente 500 g,1
+2026-09-26,Galletas surtidas,10
+2026-09-27,Arroz 1 kg,16
+2026-09-27,Aceite 1 L,5
+2026-09-27,Leche evaporada,19
+2026-09-27,Azúcar 1 kg,12
+2026-09-27,Fideos 500 g,10
+2026-09-27,Agua 625 ml,21
+2026-09-27,Detergente 500 g,2
+2026-09-27,Galletas surtidas,10
+2026-09-28,Arroz 1 kg,8
+2026-09-28,Aceite 1 L,6
+2026-09-28,Leche evaporada,19
+2026-09-28,Fideos 500 g,8
+2026-09-28,Agua 625 ml,5
+2026-09-28,Detergente 500 g,4
+2026-09-28,Galletas surtidas,4
+2026-09-29,Arroz 1 kg,10
+2026-09-29,Aceite 1 L,7
+2026-09-29,Leche evaporada,13
+2026-09-29,Azúcar 1 kg,7
+2026-09-29,Fideos 500 g,8
+2026-09-29,Agua 625 ml,12
+2026-09-29,Detergente 500 g,3
+2026-09-29,Galletas surtidas,12
+2026-09-30,Arroz 1 kg,12
+2026-09-30,Aceite 1 L,4
+2026-09-30,Leche evaporada,27
+2026-09-30,Azúcar 1 kg,4
+2026-09-30,Fideos 500 g,8
+2026-09-30,Agua 625 ml,10
+2026-09-30,Detergente 500 g,3
+2026-09-30,Galletas surtidas,10
+2026-10-01,Arroz 1 kg,10
+2026-10-01,Aceite 1 L,6
+2026-10-01,Leche evaporada,7
+2026-10-01,Azúcar 1 kg,3
+2026-10-01,Fideos 500 g,7
+2026-10-01,Agua 625 ml,7
+2026-10-01,Detergente 500 g,2
+2026-10-01,Galletas surtidas,4
+2026-10-02,Arroz 1 kg,17
+2026-10-02,Aceite 1 L,8
+2026-10-02,Leche evaporada,27
+2026-10-02,Azúcar 1 kg,8
+2026-10-02,Fideos 500 g,8
+2026-10-02,Agua 625 ml,11
+2026-10-02,Detergente 500 g,5
+2026-10-02,Galletas surtidas,16
+2026-10-03,Arroz 1 kg,10
+2026-10-03,Aceite 1 L,10
+2026-10-03,Leche evaporada,24
+2026-10-03,Azúcar 1 kg,9
+2026-10-03,Fideos 500 g,4
+2026-10-03,Agua 625 ml,21
+2026-10-03,Detergente 500 g,4
+2026-10-03,Galletas surtidas,10
+2026-10-04,Arroz 1 kg,14
+2026-10-04,Aceite 1 L,8
+2026-10-04,Leche evaporada,27
+2026-10-04,Azúcar 1 kg,7
+2026-10-04,Fideos 500 g,11
+2026-10-04,Agua 625 ml,21
+2026-10-04,Detergente 500 g,6
+2026-10-04,Galletas surtidas,11
+2026-10-05,Arroz 1 kg,7
+2026-10-05,Aceite 1 L,7
+2026-10-05,Leche evaporada,15
+2026-10-05,Azúcar 1 kg,7
+2026-10-05,Fideos 500 g,9
+2026-10-05,Agua 625 ml,10
+2026-10-05,Detergente 500 g,1
+2026-10-05,Galletas surtidas,7
+2026-10-06,Arroz 1 kg,3
+2026-10-06,Aceite 1 L,6
+2026-10-06,Leche evaporada,16
+2026-10-06,Azúcar 1 kg,6
+2026-10-06,Fideos 500 g,6
+2026-10-06,Agua 625 ml,14
+2026-10-06,Detergente 500 g,3
+2026-10-06,Galletas surtidas,12
+2026-10-07,Arroz 1 kg,9
+2026-10-07,Aceite 1 L,7
+2026-10-07,Leche evaporada,21
+2026-10-07,Azúcar 1 kg,11
+2026-10-07,Fideos 500 g,5
+2026-10-07,Agua 625 ml,14
+2026-10-07,Detergente 500 g,1
+2026-10-07,Galletas surtidas,5
+2026-10-08,Arroz 1 kg,3
+2026-10-08,Aceite 1 L,7
+2026-10-08,Leche evaporada,8
+2026-10-08,Azúcar 1 kg,7
+2026-10-08,Fideos 500 g,6
+2026-10-08,Agua 625 ml,11
+2026-10-08,Detergente 500 g,2
+2026-10-08,Galletas surtidas,9
+2026-10-09,Arroz 1 kg,18
+2026-10-09,Aceite 1 L,7
+2026-10-09,Leche evaporada,22
+2026-10-09,Azúcar 1 kg,12
+2026-10-09,Fideos 500 g,8
+2026-10-09,Agua 625 ml,11
+2026-10-09,Detergente 500 g,4
+2026-10-09,Galletas surtidas,14
+2026-10-10,Arroz 1 kg,7
+2026-10-10,Aceite 1 L,6
+2026-10-10,Leche evaporada,25
+2026-10-10,Azúcar 1 kg,12
+2026-10-10,Fideos 500 g,8
+2026-10-10,Agua 625 ml,19
+2026-10-10,Detergente 500 g,4
+2026-10-10,Galletas surtidas,8
+2026-10-11,Arroz 1 kg,8
+2026-10-11,Aceite 1 L,6
+2026-10-11,Leche evaporada,24
+2026-10-11,Azúcar 1 kg,8
+2026-10-11,Fideos 500 g,7
+2026-10-11,Agua 625 ml,12
+2026-10-11,Detergente 500 g,3
+2026-10-11,Galletas surtidas,11
+2026-10-12,Arroz 1 kg,5
+2026-10-12,Aceite 1 L,6
+2026-10-12,Leche evaporada,2
+2026-10-12,Azúcar 1 kg,8
+2026-10-12,Fideos 500 g,5
+2026-10-12,Agua 625 ml,4
+2026-10-12,Detergente 500 g,4
+2026-10-12,Galletas surtidas,7
+2026-10-13,Arroz 1 kg,2
+2026-10-13,Aceite 1 L,3
+2026-10-13,Leche evaporada,15
+2026-10-13,Azúcar 1 kg,6
+2026-10-13,Fideos 500 g,8
+2026-10-13,Agua 625 ml,14
+2026-10-13,Detergente 500 g,4
+2026-10-13,Galletas surtidas,9
+2026-10-14,Arroz 1 kg,13
+2026-10-14,Aceite 1 L,6
+2026-10-14,Leche evaporada,16
+2026-10-14,Azúcar 1 kg,2
+2026-10-14,Fideos 500 g,8
+2026-10-14,Agua 625 ml,16
+2026-10-14,Detergente 500 g,3
+2026-10-14,Galletas surtidas,7
+2026-10-15,Arroz 1 kg,15
+2026-10-15,Aceite 1 L,2
+2026-10-15,Leche evaporada,16
+2026-10-15,Azúcar 1 kg,13
+2026-10-15,Fideos 500 g,4
+2026-10-15,Agua 625 ml,14
+2026-10-15,Detergente 500 g,5
+2026-10-15,Galletas surtidas,8
+2026-10-16,Arroz 1 kg,14
+2026-10-16,Aceite 1 L,9
+2026-10-16,Leche evaporada,15
+2026-10-16,Azúcar 1 kg,10
+2026-10-16,Fideos 500 g,9
+2026-10-16,Agua 625 ml,19
+2026-10-16,Detergente 500 g,4
+2026-10-16,Galletas surtidas,11
+2026-10-17,Arroz 1 kg,9
+2026-10-17,Aceite 1 L,6
+2026-10-17,Leche evaporada,24
+2026-10-17,Azúcar 1 kg,10
+2026-10-17,Fideos 500 g,7
+2026-10-17,Agua 625 ml,12
+2026-10-17,Detergente 500 g,7
+2026-10-17,Galletas surtidas,14
+2026-10-18,Arroz 1 kg,15
+2026-10-18,Aceite 1 L,2
+2026-10-18,Leche evaporada,23
+2026-10-18,Azúcar 1 kg,11
+2026-10-18,Fideos 500 g,12
+2026-10-18,Agua 625 ml,17
+2026-10-18,Detergente 500 g,4
+2026-10-18,Galletas surtidas,13
+2026-10-19,Arroz 1 kg,3
+2026-10-19,Aceite 1 L,7
+2026-10-19,Leche evaporada,16
+2026-10-19,Azúcar 1 kg,5
+2026-10-19,Fideos 500 g,9
+2026-10-19,Agua 625 ml,18
+2026-10-19,Detergente 500 g,2
+2026-10-19,Galletas surtidas,6
+2026-10-20,Arroz 1 kg,10
+2026-10-20,Aceite 1 L,5
+2026-10-20,Leche evaporada,12
+2026-10-20,Azúcar 1 kg,5
+2026-10-20,Fideos 500 g,10
+2026-10-20,Agua 625 ml,15
+2026-10-20,Detergente 500 g,2
+2026-10-20,Galletas surtidas,4
+2026-10-21,Arroz 1 kg,14
+2026-10-21,Aceite 1 L,7
+2026-10-21,Leche evaporada,23
+2026-10-21,Azúcar 1 kg,9
+2026-10-21,Fideos 500 g,4
+2026-10-21,Agua 625 ml,12
+2026-10-21,Detergente 500 g,1
+2026-10-21,Galletas surtidas,6
+2026-10-22,Arroz 1 kg,9
+2026-10-22,Aceite 1 L,6
+2026-10-22,Leche evaporada,10
+2026-10-22,Azúcar 1 kg,7
+2026-10-22,Fideos 500 g,7
+2026-10-22,Agua 625 ml,12
+2026-10-22,Detergente 500 g,4
+2026-10-22,Galletas surtidas,9
+2026-10-23,Arroz 1 kg,12
+2026-10-23,Aceite 1 L,8
+2026-10-23,Leche evaporada,20
+2026-10-23,Azúcar 1 kg,8
+2026-10-23,Fideos 500 g,7
+2026-10-23,Agua 625 ml,15
+2026-10-23,Detergente 500 g,4
+2026-10-23,Galletas surtidas,12
+2026-10-24,Arroz 1 kg,13
+2026-10-24,Aceite 1 L,7
+2026-10-24,Leche evaporada,19
+2026-10-24,Azúcar 1 kg,7
+2026-10-24,Fideos 500 g,9
+2026-10-24,Agua 625 ml,19
+2026-10-24,Detergente 500 g,5
+2026-10-24,Galletas surtidas,11
+2026-10-25,Arroz 1 kg,14
+2026-10-25,Aceite 1 L,5
+2026-10-25,Leche evaporada,10
+2026-10-25,Azúcar 1 kg,10
+2026-10-25,Fideos 500 g,6
+2026-10-25,Agua 625 ml,18
+2026-10-25,Detergente 500 g,3
+2026-10-25,Galletas surtidas,4
+2026-10-26,Arroz 1 kg,6
+2026-10-26,Aceite 1 L,8
+2026-10-26,Leche evaporada,12
+2026-10-26,Azúcar 1 kg,4
+2026-10-26,Fideos 500 g,4
+2026-10-26,Agua 625 ml,13
+2026-10-26,Detergente 500 g,4
+2026-10-26,Galletas surtidas,8
+2026-10-27,Arroz 1 kg,14
+2026-10-27,Aceite 1 L,6
+2026-10-27,Leche evaporada,14
+2026-10-27,Azúcar 1 kg,8
+2026-10-27,Fideos 500 g,9
+2026-10-27,Agua 625 ml,15
+2026-10-27,Detergente 500 g,4
+2026-10-27,Galletas surtidas,5
+2026-10-28,Arroz 1 kg,9
+2026-10-28,Aceite 1 L,6
+2026-10-28,Leche evaporada,13
+2026-10-28,Azúcar 1 kg,10
+2026-10-28,Fideos 500 g,7
+2026-10-28,Agua 625 ml,14
+2026-10-28,Detergente 500 g,3
+2026-10-28,Galletas surtidas,15
+2026-10-29,Arroz 1 kg,13
+2026-10-29,Aceite 1 L,5
+2026-10-29,Leche evaporada,14
+2026-10-29,Azúcar 1 kg,13
+2026-10-29,Fideos 500 g,5
+2026-10-29,Agua 625 ml,14
+2026-10-29,Detergente 500 g,4
+2026-10-29,Galletas surtidas,8
+2026-10-30,Arroz 1 kg,9
+2026-10-30,Aceite 1 L,7
+2026-10-30,Leche evaporada,21
+2026-10-30,Azúcar 1 kg,13
+2026-10-30,Fideos 500 g,10
+2026-10-30,Agua 625 ml,15
+2026-10-30,Detergente 500 g,5
+2026-10-30,Galletas surtidas,13
+2026-10-31,Arroz 1 kg,13
+2026-10-31,Aceite 1 L,7
+2026-10-31,Leche evaporada,18
+2026-10-31,Azúcar 1 kg,11
+2026-10-31,Fideos 500 g,6
+2026-10-31,Agua 625 ml,13
+2026-10-31,Detergente 500 g,4
+2026-10-31,Galletas surtidas,7
+2026-11-01,Arroz 1 kg,11
+2026-11-01,Aceite 1 L,3
+2026-11-01,Leche evaporada,16
+2026-11-01,Azúcar 1 kg,11
+2026-11-01,Fideos 500 g,10
+2026-11-01,Agua 625 ml,15
+2026-11-01,Detergente 500 g,4
+2026-11-01,Galletas surtidas,7
+2026-11-02,Arroz 1 kg,15
+2026-11-02,Aceite 1 L,6
+2026-11-02,Leche evaporada,19
+2026-11-02,Azúcar 1 kg,5
+2026-11-02,Fideos 500 g,6
+2026-11-02,Agua 625 ml,4
+2026-11-02,Detergente 500 g,4
+2026-11-02,Galletas surtidas,11
+2026-11-03,Arroz 1 kg,3
+2026-11-03,Aceite 1 L,5
+2026-11-03,Leche evaporada,17
+2026-11-03,Azúcar 1 kg,3
+2026-11-03,Fideos 500 g,2
+2026-11-03,Agua 625 ml,7
+2026-11-03,Detergente 500 g,2
+2026-11-03,Galletas surtidas,4
+2026-11-04,Arroz 1 kg,9
+2026-11-04,Aceite 1 L,5
+2026-11-04,Leche evaporada,17
+2026-11-04,Azúcar 1 kg,9
+2026-11-04,Fideos 500 g,9
+2026-11-04,Agua 625 ml,15
+2026-11-04,Detergente 500 g,2
+2026-11-04,Galletas surtidas,7
+2026-11-05,Arroz 1 kg,6
+2026-11-05,Aceite 1 L,3
+2026-11-05,Leche evaporada,14
+2026-11-05,Azúcar 1 kg,7
+2026-11-05,Fideos 500 g,7
+2026-11-05,Agua 625 ml,5
+2026-11-05,Detergente 500 g,2
+2026-11-05,Galletas surtidas,8
+2026-11-06,Arroz 1 kg,12
+2026-11-06,Aceite 1 L,6
+2026-11-06,Leche evaporada,19
+2026-11-06,Azúcar 1 kg,8
+2026-11-06,Fideos 500 g,10
+2026-11-06,Agua 625 ml,17
+2026-11-06,Detergente 500 g,4
+2026-11-06,Galletas surtidas,9
+2026-11-07,Arroz 1 kg,12
+2026-11-07,Aceite 1 L,2
+2026-11-07,Leche evaporada,15
+2026-11-07,Azúcar 1 kg,10
+2026-11-07,Fideos 500 g,5
+2026-11-07,Agua 625 ml,16
+2026-11-07,Detergente 500 g,4
+2026-11-07,Galletas surtidas,7
+2026-11-08,Arroz 1 kg,12
+2026-11-08,Aceite 1 L,6
+2026-11-08,Leche evaporada,22
+2026-11-08,Azúcar 1 kg,11
+2026-11-08,Fideos 500 g,8
+2026-11-08,Agua 625 ml,12
+2026-11-08,Detergente 500 g,4
+2026-11-08,Galletas surtidas,11
+2026-11-09,Arroz 1 kg,11
+2026-11-09,Aceite 1 L,6
+2026-11-09,Leche evaporada,10
+2026-11-09,Azúcar 1 kg,4
+2026-11-09,Fideos 500 g,5
+2026-11-09,Agua 625 ml,8
+2026-11-09,Detergente 500 g,2
+2026-11-09,Galletas surtidas,8
+2026-11-10,Arroz 1 kg,7
+2026-11-10,Aceite 1 L,5
+2026-11-10,Leche evaporada,17
+2026-11-10,Azúcar 1 kg,6
+2026-11-10,Fideos 500 g,11
+2026-11-10,Agua 625 ml,10
+2026-11-10,Detergente 500 g,4
+2026-11-10,Galletas surtidas,8
+2026-11-11,Arroz 1 kg,13
+2026-11-11,Aceite 1 L,1
+2026-11-11,Leche evaporada,10
+2026-11-11,Azúcar 1 kg,8
+2026-11-11,Fideos 500 g,7
+2026-11-11,Agua 625 ml,20
+2026-11-11,Detergente 500 g,3
+2026-11-11,Galletas surtidas,12
+2026-11-12,Arroz 1 kg,11
+2026-11-12,Aceite 1 L,7
+2026-11-12,Leche evaporada,16
+2026-11-12,Azúcar 1 kg,7
+2026-11-12,Fideos 500 g,7
+2026-11-12,Agua 625 ml,7
+2026-11-12,Detergente 500 g,4
+2026-11-12,Galletas surtidas,5
+2026-11-13,Arroz 1 kg,13
+2026-11-13,Aceite 1 L,11
+2026-11-13,Leche evaporada,19
+2026-11-13,Azúcar 1 kg,10
+2026-11-13,Fideos 500 g,11
+2026-11-13,Agua 625 ml,16
+2026-11-13,Detergente 500 g,3
+2026-11-13,Galletas surtidas,12
+2026-11-14,Arroz 1 kg,14
+2026-11-14,Aceite 1 L,8
+2026-11-14,Leche evaporada,16
+2026-11-14,Azúcar 1 kg,14
+2026-11-14,Fideos 500 g,12
+2026-11-14,Agua 625 ml,15
+2026-11-14,Detergente 500 g,4
+2026-11-14,Galletas surtidas,10
+2026-11-15,Arroz 1 kg,17
+2026-11-15,Aceite 1 L,6
+2026-11-15,Leche evaporada,23
+2026-11-15,Azúcar 1 kg,9
+2026-11-15,Fideos 500 g,7
+2026-11-15,Agua 625 ml,18
+2026-11-15,Detergente 500 g,6
+2026-11-15,Galletas surtidas,11
+2026-11-16,Arroz 1 kg,7
+2026-11-16,Aceite 1 L,6
+2026-11-16,Leche evaporada,14
+2026-11-16,Azúcar 1 kg,8
+2026-11-16,Fideos 500 g,9
+2026-11-16,Agua 625 ml,15
+2026-11-16,Detergente 500 g,2
+2026-11-16,Galletas surtidas,14
+2026-11-17,Arroz 1 kg,9
+2026-11-17,Aceite 1 L,6
+2026-11-17,Leche evaporada,11
+2026-11-17,Azúcar 1 kg,7
+2026-11-17,Fideos 500 g,2
+2026-11-17,Agua 625 ml,18
+2026-11-17,Detergente 500 g,4
+2026-11-17,Galletas surtidas,5
+2026-11-18,Arroz 1 kg,4
+2026-11-18,Aceite 1 L,2
+2026-11-18,Leche evaporada,20
+2026-11-18,Azúcar 1 kg,6
+2026-11-18,Fideos 500 g,6
+2026-11-18,Agua 625 ml,10
+2026-11-18,Detergente 500 g,3
+2026-11-18,Galletas surtidas,5
+2026-11-19,Arroz 1 kg,9
+2026-11-19,Aceite 1 L,2
+2026-11-19,Leche evaporada,14
+2026-11-19,Azúcar 1 kg,8
+2026-11-19,Fideos 500 g,7
+2026-11-19,Agua 625 ml,10
+2026-11-19,Detergente 500 g,2
+2026-11-19,Galletas surtidas,8
+2026-11-20,Arroz 1 kg,11
+2026-11-20,Aceite 1 L,10
+2026-11-20,Leche evaporada,23
+2026-11-20,Azúcar 1 kg,10
+2026-11-20,Fideos 500 g,7
+2026-11-20,Agua 625 ml,13
+2026-11-20,Detergente 500 g,3
+2026-11-20,Galletas surtidas,10
+2026-11-21,Arroz 1 kg,14
+2026-11-21,Aceite 1 L,8
+2026-11-21,Leche evaporada,22
+2026-11-21,Azúcar 1 kg,15
+2026-11-21,Fideos 500 g,7
+2026-11-21,Agua 625 ml,15
+2026-11-21,Detergente 500 g,7
+2026-11-21,Galletas surtidas,6
+2026-11-22,Arroz 1 kg,11
+2026-11-22,Aceite 1 L,7
+2026-11-22,Leche evaporada,20
+2026-11-22,Azúcar 1 kg,11
+2026-11-22,Fideos 500 g,8
+2026-11-22,Agua 625 ml,17
+2026-11-22,Detergente 500 g,4
+2026-11-22,Galletas surtidas,13
+2026-11-23,Arroz 1 kg,3
+2026-11-23,Aceite 1 L,3
+2026-11-23,Leche evaporada,14
+2026-11-23,Azúcar 1 kg,4
+2026-11-23,Fideos 500 g,4
+2026-11-23,Agua 625 ml,13
+2026-11-23,Detergente 500 g,2
+2026-11-23,Galletas surtidas,10
+2026-11-24,Arroz 1 kg,11
+2026-11-24,Aceite 1 L,6
+2026-11-24,Leche evaporada,16
+2026-11-24,Azúcar 1 kg,7
+2026-11-24,Fideos 500 g,3
+2026-11-24,Agua 625 ml,11
+2026-11-24,Detergente 500 g,3
+2026-11-24,Galletas surtidas,7
+2026-11-25,Arroz 1 kg,9
+2026-11-25,Aceite 1 L,6
+2026-11-25,Leche evaporada,10
+2026-11-25,Azúcar 1 kg,9
+2026-11-25,Fideos 500 g,10
+2026-11-25,Agua 625 ml,9
+2026-11-25,Detergente 500 g,3
+2026-11-25,Galletas surtidas,8
+2026-11-26,Arroz 1 kg,14
+2026-11-26,Aceite 1 L,6
+2026-11-26,Leche evaporada,18
+2026-11-26,Azúcar 1 kg,5
+2026-11-26,Fideos 500 g,6
+2026-11-26,Agua 625 ml,11
+2026-11-26,Detergente 500 g,1
+2026-11-26,Galletas surtidas,12
+2026-11-27,Arroz 1 kg,15
+2026-11-27,Aceite 1 L,4
+2026-11-27,Leche evaporada,23
+2026-11-27,Azúcar 1 kg,9
+2026-11-27,Fideos 500 g,9
+2026-11-27,Agua 625 ml,17
+2026-11-27,Detergente 500 g,3
+2026-11-27,Galletas surtidas,11
+2026-11-28,Arroz 1 kg,17
+2026-11-28,Aceite 1 L,6
+2026-11-28,Leche evaporada,15
+2026-11-28,Azúcar 1 kg,6
+2026-11-28,Fideos 500 g,6
+2026-11-28,Agua 625 ml,17
+2026-11-28,Detergente 500 g,6
+2026-11-28,Galletas surtidas,12
+2026-11-29,Arroz 1 kg,13
+2026-11-29,Aceite 1 L,11
+2026-11-29,Leche evaporada,17
+2026-11-29,Azúcar 1 kg,8
+2026-11-29,Fideos 500 g,10
+2026-11-29,Agua 625 ml,18
+2026-11-29,Detergente 500 g,3
+2026-11-29,Galletas surtidas,8
+2026-11-30,Arroz 1 kg,10
+2026-11-30,Aceite 1 L,5
+2026-11-30,Leche evaporada,8
+2026-11-30,Azúcar 1 kg,7
+2026-11-30,Fideos 500 g,5
+2026-11-30,Agua 625 ml,13
+2026-11-30,Detergente 500 g,3
+2026-11-30,Galletas surtidas,8
+2026-12-01,Arroz 1 kg,8
+2026-12-01,Aceite 1 L,7
+2026-12-01,Leche evaporada,21
+2026-12-01,Azúcar 1 kg,6
+2026-12-01,Fideos 500 g,8
+2026-12-01,Agua 625 ml,8
+2026-12-01,Detergente 500 g,3
+2026-12-01,Galletas surtidas,10
+2026-12-02,Arroz 1 kg,14
+2026-12-02,Aceite 1 L,4
+2026-12-02,Leche evaporada,14
+2026-12-02,Azúcar 1 kg,7
+2026-12-02,Fideos 500 g,3
+2026-12-02,Agua 625 ml,11
+2026-12-02,Detergente 500 g,2
+2026-12-02,Galletas surtidas,9
+2026-12-03,Arroz 1 kg,5
+2026-12-03,Aceite 1 L,2
+2026-12-03,Leche evaporada,14
+2026-12-03,Azúcar 1 kg,8
+2026-12-03,Fideos 500 g,5
+2026-12-03,Agua 625 ml,14
+2026-12-03,Detergente 500 g,3
+2026-12-03,Galletas surtidas,6
+2026-12-04,Arroz 1 kg,14
+2026-12-04,Aceite 1 L,4
+2026-12-04,Leche evaporada,16
+2026-12-04,Azúcar 1 kg,10
+2026-12-04,Fideos 500 g,10
+2026-12-04,Agua 625 ml,15
+2026-12-04,Detergente 500 g,5
+2026-12-04,Galletas surtidas,9
+2026-12-05,Arroz 1 kg,14
+2026-12-05,Aceite 1 L,10
+2026-12-05,Leche evaporada,16
+2026-12-05,Azúcar 1 kg,16
+2026-12-05,Fideos 500 g,7
+2026-12-05,Agua 625 ml,15
+2026-12-05,Detergente 500 g,4
+2026-12-05,Galletas surtidas,14
+2026-12-06,Arroz 1 kg,9
+2026-12-06,Aceite 1 L,3
+2026-12-06,Leche evaporada,23
+2026-12-06,Azúcar 1 kg,12
+2026-12-06,Fideos 500 g,10
+2026-12-06,Agua 625 ml,26
+2026-12-06,Detergente 500 g,4
+2026-12-06,Galletas surtidas,12
+2026-12-07,Arroz 1 kg,12
+2026-12-07,Aceite 1 L,6
+2026-12-07,Leche evaporada,22
+2026-12-07,Azúcar 1 kg,4
+2026-12-07,Fideos 500 g,5
+2026-12-07,Detergente 500 g,4
+2026-12-07,Galletas surtidas,7
+2026-12-08,Arroz 1 kg,12
+2026-12-08,Aceite 1 L,9
+2026-12-08,Leche evaporada,14
+2026-12-08,Azúcar 1 kg,6
+2026-12-08,Fideos 500 g,5
+2026-12-08,Agua 625 ml,8
+2026-12-08,Detergente 500 g,2
+2026-12-08,Galletas surtidas,10
+2026-12-09,Arroz 1 kg,9
+2026-12-09,Aceite 1 L,5
+2026-12-09,Leche evaporada,13
+2026-12-09,Azúcar 1 kg,9
+2026-12-09,Fideos 500 g,7
+2026-12-09,Agua 625 ml,10
+2026-12-09,Detergente 500 g,4
+2026-12-09,Galletas surtidas,8
+2026-12-10,Arroz 1 kg,5
+2026-12-10,Aceite 1 L,8
+2026-12-10,Leche evaporada,16
+2026-12-10,Azúcar 1 kg,5
+2026-12-10,Fideos 500 g,8
+2026-12-10,Agua 625 ml,12
+2026-12-10,Detergente 500 g,1
+2026-12-10,Galletas surtidas,13
+2026-12-11,Arroz 1 kg,14
+2026-12-11,Aceite 1 L,9
+2026-12-11,Leche evaporada,21
+2026-12-11,Azúcar 1 kg,9
+2026-12-11,Fideos 500 g,5
+2026-12-11,Agua 625 ml,19
+2026-12-11,Detergente 500 g,4
+2026-12-11,Galletas surtidas,10
+2026-12-12,Arroz 1 kg,14
+2026-12-12,Aceite 1 L,7
+2026-12-12,Leche evaporada,23
+2026-12-12,Azúcar 1 kg,9
+2026-12-12,Fideos 500 g,8
+2026-12-12,Agua 625 ml,7
+2026-12-12,Detergente 500 g,4
+2026-12-12,Galletas surtidas,13
+2026-12-13,Arroz 1 kg,17
+2026-12-13,Aceite 1 L,6
+2026-12-13,Leche evaporada,19
+2026-12-13,Azúcar 1 kg,14
+2026-12-13,Fideos 500 g,8
+2026-12-13,Agua 625 ml,18
+2026-12-13,Detergente 500 g,6
+2026-12-13,Galletas surtidas,11

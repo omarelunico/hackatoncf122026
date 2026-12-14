@@ -6,3 +6,5 @@ dist/
 __pycache__/
 *.tar.gz
 .atl/
+.venv/
+foto*.jpg
